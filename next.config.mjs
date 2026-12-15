@@ -29,10 +29,9 @@ function getTurboRules() {
 
 const nextConfig = {
   reactStrictMode: true,
-  experimental: {
-    turbo: {
-      rules: getTurboRules(),
-    },
+  // Next.js 15.5 moved this off `experimental.turbo` (deprecated).
+  turbopack: {
+    rules: getTurboRules(),
   },
   images: {
     remotePatterns: [
